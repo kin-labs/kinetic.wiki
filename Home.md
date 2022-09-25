@@ -24,7 +24,7 @@ Status: `In Progress`
 
 ### Kinetic Dart SDK
 
-Status: `Public Beta`
+Status: `Release Candidate`
 
 - [Documentation](https://kinetic.kin.org/docs/sdk/dart)
 - [Package](https://pub.dev/packages/kinetic)
@@ -55,7 +55,7 @@ Status: `In Progress`
 
 ### Kinetic TypeScript SDK
 
-Status: `Public Beta`
+Status: `Release Candidate`
 
 - [Documentation](https://kinetic.kin.org/docs/sdk/typescript)
 - [Package](https://pub.dev/packages/kinetic)
@@ -67,7 +67,7 @@ Status: `Public Beta`
 
 ### Kinetic Unity SDK
 
-Status: `Public Beta`
+Status: `Release Candidate`
 
 - [Documentation](https://kinetic.kin.org/docs/sdk/unity)
 - [Package](x)
