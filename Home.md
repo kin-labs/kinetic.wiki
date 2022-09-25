@@ -18,7 +18,7 @@ Status: `In Progress`
 <!--
 - [Documentation](https://kinetic.kin.org/docs/sdk/android)
 - [Package](x)
-- [Repository](https://github.com/kin-labs/kinetic-android)
+- [Repository](https://github.com/kin-labs/kinetic-android-sdk)
 - [Starter App](https://github.com/kin-starters/kinetic-android-starter)
 -->
 
@@ -28,7 +28,7 @@ Status: `Public Beta`
 
 - [Documentation](https://kinetic.kin.org/docs/sdk/dart)
 - [Package](https://pub.dev/packages/kinetic)
-- [Repository](https://github.com/kin-labs/kinetic-dart)
+- [Repository](https://github.com/kin-labs/kinetic-dart-sdk)
 - [Starter App](https://github.com/kin-starters/kinetic-dart-starter)
 
 ### Kinetic iOS SDK
@@ -37,7 +37,7 @@ Status: `In Progress`
 <!--
 - [Documentation](https://kinetic.kin.org/docs/sdk/ios)
 - [Package](x)
-- [Repository](https://github.com/kin-labs/kinetic-ios)
+- [Repository](https://github.com/kin-labs/kinetic-ios-sdk)
 - [Starter App](https://github.com/kin-starters/kinetic-ios-starter)
 -->
 
@@ -47,7 +47,7 @@ Status: `In Progress`
 <!--
 - [Documentation](https://kinetic.kin.org/docs/sdk/python)
 - [Package](https://pypi.org/project/kinetic-sdk/)
-- [Repository](https://github.com/kin-labs/kinetic-python)
+- [Repository](https://github.com/kin-labs/kinetic-python-sdk)
 - [Starter App](https://github.com/kin-starters/kinetic-python-starter)
 -->
 
@@ -71,6 +71,6 @@ Status: `Public Beta`
 
 - [Documentation](https://kinetic.kin.org/docs/sdk/unity)
 - [Package](x)
-- [Repository](https://github.com/kin-labs/kinetic-unity)
+- [Repository](https://github.com/kin-labs/kinetic-unity-sdk)
 - [Starter App](https://github.com/kin-starters/kinetic-unity-starter)
 
